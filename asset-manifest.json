@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sri-maruthi-core-fitness-gym-koramangala-website/static/css/main.fcadbde5.css",
+    "main.js": "/sri-maruthi-core-fitness-gym-koramangala-website/static/js/main.2033d315.js",
+    "index.html": "/sri-maruthi-core-fitness-gym-koramangala-website/index.html",
+    "main.fcadbde5.css.map": "/sri-maruthi-core-fitness-gym-koramangala-website/static/css/main.fcadbde5.css.map",
+    "main.2033d315.js.map": "/sri-maruthi-core-fitness-gym-koramangala-website/static/js/main.2033d315.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fcadbde5.css",
+    "static/js/main.2033d315.js"
+  ]
+}
